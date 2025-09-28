@@ -1,0 +1,19 @@
+# Node modules (don’t upload dependencies)
+node_modules/
+
+# Environment variables (secrets like Mongo URI)
+.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Uploads (if you don’t want to push files users uploaded)
+uploads/
